@@ -118,3 +118,4 @@ fchownat: 1
 inotify_rm_watch: 1
 shutdown: 1
 gettimeofday: 1
+execveat: 1
